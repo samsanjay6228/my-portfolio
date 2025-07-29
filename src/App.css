@@ -1,0 +1,55 @@
+/* src/App.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #ffffff;
+  color: #333;
+}
+
+.container {
+  text-align: center;
+  padding: 2rem;
+}
+
+.header {
+  background-color: #e6ffff;
+  padding: 1rem;
+  font-size: 28px;
+  color: #00cccc;
+  font-weight: bold;
+}
+
+.highlight {
+  color: #00cccc;
+}
+
+.roles {
+  font-size: 18px;
+  margin: 1rem 0;
+}
+
+.resume-button {
+  background-color: #99fff9;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.resume-button:hover {
+  background-color: #66ffff;
+}
+
+.hero-img {
+  margin-top: 2rem;
+  max-width: 300px;
+  height: auto;
+}
+.resume-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
